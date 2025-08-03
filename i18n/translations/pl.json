@@ -1,0 +1,39 @@
+{
+  "common": {
+    "appTitle": "Kalkulator masy i środka ciężkości",
+    "loading": "Ładowanie...",
+    "error": "Błąd",
+    "success": "Sukces",
+    "calculate": "Oblicz",
+    "selectAircraft": "Wybierz samolot",
+    "units": "Jednostki",
+    "language": "Język",
+    "imperial": "Imperial (lbs, in)",
+    "metric": "Metryczne (kg, m)",
+    "english": "English",
+    "german": "Deutsch",
+    "polish": "Polski"
+  },
+  "aircraft": {
+    "piperCherokee140": "Piper Cherokee 140",
+    "piperCherokee150": "Piper Cherokee 150",
+    "piperCherokee160": "Piper Cherokee 160",
+    "piperCherokee180": "Piper Cherokee 180",
+    "cessna150": "Cessna 150",
+    "cessna172": "Cessna 172",
+    "cessna182": "Cessna 182"
+  },
+  "loadingPoints": {
+    "pilot": "Pilot i pasażer przedni",
+    "rearPassenger": "Pasażer tylny",
+    "baggage": "Obszar bagażu",
+    "fuel": "Paliwo (użytkowe)"
+  },
+  "results": {
+    "totalWeight": "Całkowita masa",
+    "cgPosition": "Środek ciężkości",
+    "withinLimits": "W granicach dopuszczalnych",
+    "outOfLimits": "POZA GRANICAMI DOPUSZCZALNYMI!",
+    "cgRange": "Zakres środka ciężkości"
+  }
+}

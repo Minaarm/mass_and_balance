@@ -1,0 +1,39 @@
+{
+  "common": {
+    "appTitle": "Masse- und Schwerpunktrechner",
+    "loading": "Wird geladen...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "calculate": "Berechnen",
+    "selectAircraft": "Flugzeug auswählen",
+    "units": "Einheiten",
+    "language": "Sprache",
+    "imperial": "Imperial (lbs, in)",
+    "metric": "Metrisch (kg, m)",
+    "english": "English",
+    "german": "Deutsch",
+    "polish": "Polski"
+  },
+  "aircraft": {
+    "piperCherokee140": "Piper Cherokee 140",
+    "piperCherokee150": "Piper Cherokee 150",
+    "piperCherokee160": "Piper Cherokee 160",
+    "piperCherokee180": "Piper Cherokee 180",
+    "cessna150": "Cessna 150",
+    "cessna172": "Cessna 172",
+    "cessna182": "Cessna 182"
+  },
+  "loadingPoints": {
+    "pilot": "Pilot & Frontpassagier",
+    "rearPassenger": "Heckpassagier",
+    "baggage": "Gepäckbereich",
+    "fuel": "Treibstoff (nutzbar)"
+  },
+  "results": {
+    "totalWeight": "Gesamtgewicht",
+    "cgPosition": "Schwerpunkt",
+    "withinLimits": "Innerhalb der Grenzen",
+    "outOfLimits": "AUßERHALB DER GRENZEN!",
+    "cgRange": "Schwerpunktbereich"
+  }
+}

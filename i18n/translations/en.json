@@ -1,0 +1,39 @@
+{
+  "common": {
+    "appTitle": "Mass and Balance Calculator",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "calculate": "Calculate",
+    "selectAircraft": "Select Aircraft",
+    "units": "Units",
+    "language": "Language",
+    "imperial": "Imperial (lbs, in)",
+    "metric": "Metric (kg, m)",
+    "english": "English",
+    "german": "Deutsch",
+    "polish": "Polski"
+  },
+  "aircraft": {
+    "piperCherokee140": "Piper Cherokee 140",
+    "piperCherokee150": "Piper Cherokee 150",
+    "piperCherokee160": "Piper Cherokee 160",
+    "piperCherokee180": "Piper Cherokee 180",
+    "cessna150": "Cessna 150",
+    "cessna172": "Cessna 172",
+    "cessna182": "Cessna 182"
+  },
+  "loadingPoints": {
+    "pilot": "Pilot & Front Passenger",
+    "rearPassenger": "Rear Passenger",
+    "baggage": "Baggage Area",
+    "fuel": "Fuel (Usable)"
+  },
+  "results": {
+    "totalWeight": "Total Weight",
+    "cgPosition": "CG Position",
+    "withinLimits": "Within Limits",
+    "outOfLimits": "OUT OF LIMITS!",
+    "cgRange": "CG Range"
+  }
+}

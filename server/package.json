@@ -1,0 +1,23 @@
+{
+  "name": "mass-balance-server",
+  "version": "1.0.0",
+  "description": "Mass and Balance Calculator Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["aviation", "mass and balance", "nodejs", "express"],
+  "author": "Aviation Calculator",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.17.1",
+    "cors": "^2.8.5",
+    "body-parser": "^1.19.0",
+    "i18next": "^21.0.0",
+    "i18next-http-backend": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.15"
+  }
+}
